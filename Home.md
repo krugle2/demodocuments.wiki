@@ -1,0 +1,1 @@
+This GitHub repository contains a sample of non-code documents used to demonstration how Krugle can parse and index a wide variety of file types, including Excel, Word, PowerPoint, HTML, XML, PDF, Visio, CSV, TSV, etc.
